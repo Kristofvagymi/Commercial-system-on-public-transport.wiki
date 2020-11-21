@@ -1,24 +1,24 @@
 Description of models in the system
 
-* Ad
+* Advertisement
     * Country: String
     * From: Time
     * To: Time
     * PathsToPictures: [String]
     * Valid: Boolean
-    * MaxAppearence: integer
-    * AppereanceLeft: integer
-    * StartOfMonth: DateTime
+    * MaxAppearance: integer
+    * AppearanceLeft: integer
+    * StartOfMonth: Date
 * User
     * Username: String
     * Password: String
-    * Role: enum
+    * Role: enum of [ transport_admin, commercial_admin, advertiser ]
     * Money: integer
     * Blockable: Boolean
 * Vehicle
     * RegistrationNumber: String
     * Country: [String]
-* Admin Commercials
+* AdminAdvertisement
     * RegistrationNumber: String
     * PathsToPictures: [String]
 
