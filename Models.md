@@ -1,6 +1,7 @@
 Description of models in the system
 
 * Advertisement
+    * Id: integer
     * Country: String
     * From: Time
     * To: Time
