@@ -2,7 +2,7 @@ Description of models in the system
 
 * Advertisement
     * Id: integer
-    * Country: String
+    * Countries: [ String ]
     * From: Time
     * To: Time
     * PathsToPictures: [String]
