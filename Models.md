@@ -5,7 +5,7 @@ Description of models in the system
     * Countries: [ String ]
     * From: Time
     * To: Time
-    * PathsToPictures: [String]
+    * PicturePaths: [ String ]
     * Valid: Boolean
     * MaxAppearance: integer
     * AppearanceLeft: integer
