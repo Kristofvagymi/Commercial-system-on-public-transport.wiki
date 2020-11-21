@@ -17,7 +17,7 @@ Description of models in the system
     * Blockable: Boolean
 * Vehicle
     * RegistrationNumber: String
-    * Country: [String]
+    * Countries: [String]
 * AdminAdvertisement
     * RegistrationNumber: String
     * PathsToPictures: [String]
