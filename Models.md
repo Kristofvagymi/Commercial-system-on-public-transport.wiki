@@ -22,5 +22,7 @@ Description of models in the system
 * AdminAdvertisement
     * RegistrationNumber: String
     * PathsToPictures: [String]
+    * From: Time
+    * To: Time
 
 
