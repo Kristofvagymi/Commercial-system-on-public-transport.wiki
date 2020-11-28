@@ -57,7 +57,7 @@ This object represents an advertisement. Can be created by users with advertiser
 
 ***
 
-## AdminAdvertisement :1st_place_medal: 
+## AdminAdvertisement :bus: :chad: 
 Admin advertisements are adverisements, which are created by admin users and can override normal advertisements.
 If an admin advertisement is defined to a registration number it overrides normal ads.
 * RegistrationNumbers: [String]
