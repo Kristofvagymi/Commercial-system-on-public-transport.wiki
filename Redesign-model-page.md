@@ -1,4 +1,4 @@
-Description of models in the system
+# Description of models in the system
 
 ## User
 Represents user objects in the system. One user is given with transport_admin role which represent user of the public transportation company.
