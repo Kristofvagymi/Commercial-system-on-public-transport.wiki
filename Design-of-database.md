@@ -1,7 +1,7 @@
 # Description of models in the system
 
 ## User
-Represents user objects in the system. One user is given with transport_admin role which represent user of the public transportation company.
+Represents user objects in the system. One user is given with _transport_admin_ role which represent user of the public transportation company. And an user is given with _commercial_admin_ role which represents employee of commercial organiser company. The most common role is advertiser who can create ads and upload money. Service role represent vehicles. Vehicles can download and broadcast ads.
 * Username: String
      * Username of the user.
 * Password: String
@@ -20,6 +20,7 @@ Represents user objects in the system. One user is given with transport_admin ro
 ***
 
 ## Vehicle
+Object representing vehicle objects. Registration number can be understood like _route number_ which identifies a bus route. Routes has fixed country list.
 * RegistrationNumber: String
      * Unique registration number of the vehicle.
 * Countries: [String]
@@ -28,6 +29,7 @@ Represents user objects in the system. One user is given with transport_admin ro
 ***
 
 ## Advertisement
+This object represents an advertisement. Can be created by users with advertiser role. The advertisement image is stored on the file system, and the path to the image is stored in the db record. Favored countries and time zones can be set to the ad. If the _isSubsctiption_ variable is set to *true* the ad refreshes every month if the ad creator has enough money.
 * Id: integer
      * Unique identifier
 * Title: String
@@ -55,7 +57,9 @@ Represents user objects in the system. One user is given with transport_admin ro
 
 ***
 
-## AdminAdvertisement
+## AdminAdvertisement :1st_place_medal: 
+Admin advertisements are adverisements, which are created by admin users and can override normal advertisements.
+If an admin advertisement is defined to a registration number it overrides normal ads.
 * RegistrationNumbers: [String]
      * Registration numbers of selected vehicles.
 * FileName: String
