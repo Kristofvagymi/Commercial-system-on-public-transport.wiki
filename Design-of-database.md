@@ -1,4 +1,4 @@
-# Description of models in the system
+# Description of models in database :floppy_disk:
 
 ## User :godmode: 
 Represents user objects in the system. One user is given with _transport_admin_ role which represent user of the public transportation company. And an user is given with _commercial_admin_ role which represents employee of commercial organiser company. The most common role is advertiser who can create ads and upload money. Service role represent vehicles. Vehicles can download and broadcast ads.
