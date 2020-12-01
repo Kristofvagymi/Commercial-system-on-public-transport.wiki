@@ -70,3 +70,16 @@ If an admin advertisement is defined to a registration number it overrides norma
      * Start of favored time to show the ad.
 * To: Time
      * End of favored time to show the ad.
+
+## Payment :dollar:
+Payment collection represents payments happened in the system. It is necessarily to save to make administration and invoicing easier.
+* createdBy: [ObjectId]
+     * ObjectId of the user who bought the ad.
+* username: String
+     * Username of the client.
+* amount: Number
+     * How much money spent.
+* timeStamp: Date
+     * Timestamp of the payments
+* Title: String
+     * Title of the paid advertisement
